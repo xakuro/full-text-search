@@ -2,9 +2,9 @@
 Contributors: ishitaka
 Tags: full-text search,full-text,search,fulltext,mroonga
 Requires at least: 5.5
-Tested up to: 6.7
+Tested up to: 6.9
 Requires PHP: 7.2
-Stable tag: 2.14.7
+Stable tag: 2.14.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,11 @@ Mroonga engine is strongly recommended. InnoDB engine performs significantly wor
 
 == Changelog ==
 
+= 2.14.8 =
+
+* Supported WordPress version 6.9.
+* Updated PDF Parser library to 2.12.3.
+
 = 2.14.7 =
 
 * Supported WordPress version 6.7.
@@ -91,28 +96,6 @@ Mroonga engine is strongly recommended. InnoDB engine performs significantly wor
 
 * Supported WordPress version 6.4.
 * Updated WordPress version requirements to 5.5.
-
-= 2.12.4 =
-
-* Fixed a bug in highlighting search keywords.
-* Changed the name of "Reusable Block" to "Synced Pattern".
-
-= 2.12.3 =
-
-* Fixed a bug that characters on the management screen were sometimes garbled.
-
-= 2.12.2 =
-
-* Updated PDF Parser library to 2.7.0.
-
-= 2.12.1 =
-
-* Replaced composer autoloader with Jetpack autoloader.
-
-= 2.12.0 =
-
-* Updated PDF Parser library to 2.4.0.
-* Code refactoring to meet WordPress PHP Coding Standards.
 
 --------
 
